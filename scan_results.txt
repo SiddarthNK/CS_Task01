@@ -1,0 +1,60 @@
+1.nmap -sS 192.168.1.1
+
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 13:52 +0530
+Nmap scan report for 192.168.1.1
+Host is up (0.041s latency).
+All 1000 scanned ports on 192.168.1.1 are in ignored states.
+Not shown: 967 filtered tcp ports (no-response), 33 filtered tcp ports (net-unreach)
+
+Nmap done: 1 IP address (1 host up) scanned in 6.09 seconds
+
+2.nmap -sS scanme.nmap.org
+
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 13:53 +0530
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.38s latency).
+Other addresses for scanme.nmap.org (not scanned): 2600:3c01::f03c:91ff:fe18:bb2f
+Not shown: 996 closed tcp ports (reset)
+PORT      STATE SERVICE
+22/tcp    open  ssh
+80/tcp    open  http
+9929/tcp  open  nping-echo
+31337/tcp open  Elite
+
+Nmap done: 1 IP address (1 host up) scanned in 2.82 seconds
+
+3.nmap -sV 192.168.1.1
+
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 13:55 +0530
+Nmap scan report for 192.168.1.1
+Host is up (0.064s latency).
+All 1000 scanned ports on 192.168.1.1 are in ignored states.
+Not shown: 980 filtered tcp ports (no-response), 20 filtered tcp ports (net-unreach)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 7.52 seconds
+
+4.nmap -sS 192.168.1.1 -oN scan.txt
+
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 13:56 +0530
+Nmap scan report for 192.168.1.1
+Host is up (0.033s latency).
+All 1000 scanned ports on 192.168.1.1 are in ignored states.
+Not shown: 963 filtered tcp ports (no-response), 37 filtered tcp ports (net-unreach)
+
+Nmap done: 1 IP address (1 host up) scanned in 6.27 seconds
+
+5.nmap -sS -oX scan.xml 192.168.1.1/24
+
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 14:02 +0530
+Nmap scan report for 192.168.1.1
+Host is up (0.033s latency).
+All 1000 scanned ports on 192.168.1.1 are in ignored states.
+Not shown: 826 filtered tcp ports (no-response), 174 filtered tcp ports (net-unreach)
+
+Nmap scan report for 192.168.1.2
+Host is up (0.048s latency).
+All 1000 scanned ports on 192.168.1.2 are in ignored states.
+Not shown: 918 filtered tcp ports (no-response), 82 filtered tcp ports (net-unreach)
+
+Nmap done: 256 IP addresses (254 hosts up) scanned in 560.02 seconds
