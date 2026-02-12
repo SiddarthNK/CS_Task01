@@ -1,0 +1,14 @@
+# TCP SYN Scan
+nmap -sS scanme.nmap.org
+nmap -sS 192.168.1.1/24
+
+# Service Version Detection
+nmap -sS -sV scanme.nmap.org
+nmap -sS -sV 192.168.1.1/24
+
+# Save Results in All Formats
+nmap -sS scanme.nmap.org -oA scans/scan_results
+nmap -sS 192.168.1.1/24 -oA scans/scan_results
+
+# Generate HTML from XML
+xsltproc scans/scan_results.xml -o scans/scan_results.html
