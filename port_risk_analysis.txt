@@ -1,0 +1,9 @@
+Port 22 (SSH):
+Used for secure remote login.
+Risk: Vulnerable to brute-force attacks if weak credentials are used.
+Mitigation: Enforce key-based authentication.
+
+Port 80 (HTTP):
+Used for web traffic.
+Risk: Data transmitted in plaintext.
+Mitigation: Redirect traffic to HTTPS.
